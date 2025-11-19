@@ -17,6 +17,7 @@
 
 #include <cassert>
 #include <codec/state.h>
+#include <algorithm>
 
 extern "C" {
 #include <libswresample/swresample.h>

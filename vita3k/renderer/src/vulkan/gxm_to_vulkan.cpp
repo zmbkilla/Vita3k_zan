@@ -783,9 +783,9 @@ vk::Format translate_format(SceGxmTextureBaseFormat base_format) {
     case SCE_GXM_TEXTURE_BASE_FORMAT_S8S8S8:
         return vk::Format::eR8G8B8A8Snorm;
 
-    case SCE_GXM_TEXTURE_BASE_FORMAT_U8U3U3U2:
-        LOG_WARN("Unhandled base format SCE_GXM_TEXTURE_BASE_FORMAT_U8U3U3U2");
-        return vk::Format::eR4G4B4A4UnormPack16;
+    //case SCE_GXM_TEXTURE_BASE_FORMAT_U8U3U3U2:
+    //    LOG_WARN("Unhandled base format SCE_GXM_TEXTURE_BASE_FORMAT_U8U3U3U2");
+    //    return vk::Format::eR4G4B4A4UnormPack16;
 
     case SCE_GXM_TEXTURE_BASE_FORMAT_U4U4U4U4:
         return vk::Format::eR4G4B4A4UnormPack16;

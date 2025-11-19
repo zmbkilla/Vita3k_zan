@@ -27,6 +27,7 @@
 #include <packages/sce_types.h>
 #include <util/fs.h>
 #include <util/string_utils.h>
+#include <algorithm>
 
 #include <fmt/xchar.h>
 

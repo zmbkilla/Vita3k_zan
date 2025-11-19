@@ -42,4 +42,5 @@ struct NetCtlState {
     std::array<SceNetCtlCallback, 8> callbacks;
     bool inited = false;
     std::mutex mutex;
+    int* ctlstatemem;
 };

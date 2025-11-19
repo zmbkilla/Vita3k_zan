@@ -138,11 +138,18 @@ struct SceNetCtlIfStat {
 
 struct SceNetCtlAdhocPeerInfo;
 
+//yes we are cheating
+int emuadstate = 0;
+
 EXPORT(int, sceNetCtlAdhocDisconnect) {
     TRACY_FUNC(sceNetCtlAdhocDisconnect);
     if (!emuenv.netctl.inited) {
         return RET_ERROR(SCE_NET_CTL_ERROR_NOT_INITIALIZED);
     }
+
+    
+
+    *(emuenv.netctl.ctlstatemem) = SCE_NETCTL_STATE_DISCONNECTED;
 
     return UNIMPLEMENTED();
 }
@@ -194,6 +201,7 @@ EXPORT(int, sceNetCtlAdhocGetState, int *state) {
     }
 
     *state = SCE_NETCTL_STATE_CONNECTED;
+    emuenv.netctl.ctlstatemem = state;
     return STUBBED("state = SCE_NETCTL_STATE_CONNECTED");
 }
 
